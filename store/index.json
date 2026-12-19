@@ -1,0 +1,47 @@
+{
+    "plugins":  [
+                    {
+                        "id":  "com.boingootv.halcyon",
+                        "name":  "Halcyon Home",
+                        "summary":  "The Halcyon home screen, settings and store.",
+                        "version":  1,
+                        "apk":  "https://github.com/BoingooTV/halcyon-updates/releases/download/apps-20261219-2119/HalcyonHome.apk",
+                        "sha256":  "a4250edf7262049c7b404a2131717b175c71588cebddbbe2b35104f781d715ac"
+                    },
+                    {
+                        "id":  "com.boingootv.halcyon.plugin.ddg",
+                        "name":  "DuckDuckGo Search",
+                        "summary":  "Search the web privately from Halcyon\u0027s search bar.",
+                        "version":  1,
+                        "apk":  "https://github.com/BoingooTV/halcyon-updates/releases/download/apps-20261219-2119/ddg-search.apk",
+                        "sha256":  "2ed0e968488590790b053b6919745da2baa7e37831b7b04211cceea7c197fb24"
+                    }
+                ],
+    "essentials":  [
+                       {
+                           "id":  "com.spotify.music",
+                           "name":  "Spotify",
+                           "summary":  "Music. Ferrite uses it to play."
+                       },
+                       {
+                           "id":  "org.thoughtcrime.securesms",
+                           "name":  "Signal",
+                           "summary":  "Private messages and calls."
+                       },
+                       {
+                           "id":  "org.mozilla.firefox",
+                           "name":  "Firefox",
+                           "summary":  "A browser that blocks trackers."
+                       },
+                       {
+                           "id":  "ch.protonmail.android",
+                           "name":  "Proton Mail",
+                           "summary":  "Encrypted email."
+                       },
+                       {
+                           "id":  "app.organicmaps",
+                           "name":  "Organic Maps",
+                           "summary":  "Offline maps with no tracking."
+                       }
+                   ]
+}
